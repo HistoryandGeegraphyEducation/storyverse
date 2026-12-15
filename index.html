@@ -1,66 +1,66 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#061318">
-  <meta name="description" content="WILD VIETNAM — không gian khám phá sinh cảnh hoang dã Việt Nam.">
-  <title>WILD VIETNAM</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071614">
+<meta name="description" content="WILD VIETNAM — không gian khám phá sinh cảnh hoang dã Việt Nam.">
+<title>WILD VIETNAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-  <div class="atmosphere" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="WILD VIETNAM — Trang chủ">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 48 48"><path d="M8 34C8 18 18 8 39 8c0 19-10 31-26 31"/><path d="M10 39c7-11 15-18 27-26"/><path d="M20 27c-1-5-1-9 1-13M27 21c4 0 7 1 10 3"/></svg>
-      </span>
-      <span class="brand-copy"><strong>WILD VIETNAM</strong><small>VIỆT NAM HOANG DÃ</small></span>
-    </a>
-  </header>
+<main class="game" id="game">
+  <div class="viewport" id="viewport">
+    <div class="world" id="world">
+      <div class="ceiling"></div>
+      <div class="back-wall wall"></div>
+      <div class="left-wall wall"></div>
+      <div class="right-wall wall"></div>
+      <div class="floor"></div>
+      <div class="floor-light"></div>
+      <div class="wall-light wall-light-back"></div>
+      <div class="wall-light wall-light-left"></div>
+      <div class="wall-light wall-light-right"></div>
 
-  <main class="lab-space">
-    <div class="viewport" id="viewport">
-      <div class="room" id="room">
-        <div class="back-wall"></div>
-        <div class="side-wall left-wall"></div>
-        <div class="side-wall right-wall"></div>
-        <div class="ceiling"></div>
-        <div class="floor"></div>
-        <div class="room-ribs" aria-hidden="true"></div>
-        <div class="time-core" aria-hidden="true">
-          <div class="core-orbit orbit-a"></div>
-          <div class="core-orbit orbit-b"></div>
-          <div class="core-orbit orbit-c"></div>
-          <div class="core-object"></div>
+      <a class="door door-back d01" href="environments/rung-nhiet-doi/index.html"><span>01</span><strong>RỪNG NHIỆT ĐỚI</strong></a>
+      <a class="door door-back d02" href="environments/rung-nui-cao/index.html"><span>02</span><strong>RỪNG NÚI CAO</strong></a>
+      <a class="door door-back d03" href="environments/rung-nui-da-voi/index.html"><span>03</span><strong>RỪNG NÚI ĐÁ VÔI</strong></a>
+      <a class="door door-back d04" href="environments/rung-kho/index.html"><span>04</span><strong>RỪNG KHÔ</strong></a>
+      <a class="door door-back d05" href="environments/rung-tre-nua/index.html"><span>05</span><strong>RỪNG TRE NỨA</strong></a>
+
+      <a class="door door-left d06" href="environments/dong-co-cay-bui/index.html"><span>06</span><strong>ĐỒNG CỎ & CÂY BỤI</strong></a>
+      <a class="door door-left d07" href="environments/dat-ngap-nuoc-noi-dia/index.html"><span>07</span><strong>ĐẤT NGẬP NƯỚC NỘI ĐỊA</strong></a>
+      <a class="door door-left d08" href="environments/song-suoi-nuoc-ngot/index.html"><span>08</span><strong>SÔNG SUỐI NƯỚC NGỌT</strong></a>
+      <a class="door door-left d09" href="environments/rung-ngap-man/index.html"><span>09</span><strong>RỪNG NGẬP MẶN</strong></a>
+
+      <a class="door door-right d10" href="environments/vung-nuoc-lo/index.html"><span>10</span><strong>VÙNG NƯỚC LỢ</strong></a>
+      <a class="door door-right d11" href="environments/bien-ven-bo/index.html"><span>11</span><strong>BIỂN VEN BỜ</strong></a>
+      <a class="door door-right d12" href="environments/bien-xa-bo/index.html"><span>12</span><strong>BIỂN XA BỜ</strong></a>
+      <a class="door door-right d13" href="environments/sinh-canh-dac-thu/index.html"><span>13</span><strong>SINH CẢNH ĐẶC THÙ</strong></a>
+
+      <div class="avatar" id="avatar" aria-hidden="true">
+        <div class="avatar-shadow"></div>
+        <div class="avatar-body">
+          <div class="backpack"></div>
+          <div class="torso"></div>
+          <div class="neck"></div>
+          <div class="head"><i class="visor"></i><i class="ear ear-left"></i><i class="ear ear-right"></i></div>
+          <div class="arm arm-left"></div><div class="arm arm-right"></div>
+          <div class="leg leg-left"></div><div class="leg leg-right"></div>
         </div>
-        <section class="portal-field" aria-label="Các phòng sinh cảnh">
-          <a class="portal portal-01" href="environments/rung-nhiet-doi/index.html"><span class="portal-number">01</span><span class="portal-icon">✳</span><strong>RỪNG NHIỆT ĐỚI</strong><small>TROPICAL FOREST</small></a>
-          <a class="portal portal-02" href="environments/rung-nui-cao/index.html"><span class="portal-number">02</span><span class="portal-icon">⌁</span><strong>RỪNG NÚI CAO</strong><small>MONTANE FOREST</small></a>
-          <a class="portal portal-03" href="environments/rung-nui-da-voi/index.html"><span class="portal-number">03</span><span class="portal-icon">◇</span><strong>RỪNG NÚI ĐÁ VÔI</strong><small>LIMESTONE FOREST</small></a>
-          <a class="portal portal-04" href="environments/rung-kho/index.html"><span class="portal-number">04</span><span class="portal-icon">⌇</span><strong>RỪNG KHÔ</strong><small>DRY FOREST</small></a>
-          <a class="portal portal-05" href="environments/rung-tre-nua/index.html"><span class="portal-number">05</span><span class="portal-icon">⋮</span><strong>RỪNG TRE NỨA</strong><small>BAMBOO FOREST</small></a>
-          <a class="portal portal-06" href="environments/dong-co-cay-bui/index.html"><span class="portal-number">06</span><span class="portal-icon">〽</span><strong>ĐỒNG CỎ & CÂY BỤI</strong><small>GRASSLAND & SCRUB</small></a>
-          <a class="portal portal-07" href="environments/dat-ngap-nuoc-noi-dia/index.html"><span class="portal-number">07</span><span class="portal-icon">≈</span><strong>ĐẤT NGẬP NƯỚC NỘI ĐỊA</strong><small>INLAND WETLANDS</small></a>
-          <a class="portal portal-08" href="environments/song-suoi-nuoc-ngot/index.html"><span class="portal-number">08</span><span class="portal-icon">⌇</span><strong>SÔNG SUỐI NƯỚC NGỌT</strong><small>FRESHWATER SYSTEMS</small></a>
-          <a class="portal portal-09" href="environments/rung-ngap-man/index.html"><span class="portal-number">09</span><span class="portal-icon">♧</span><strong>RỪNG NGẬP MẶN</strong><small>MANGROVE FOREST</small></a>
-          <a class="portal portal-10" href="environments/vung-nuoc-lo/index.html"><span class="portal-number">10</span><span class="portal-icon">⌘</span><strong>VÙNG NƯỚC LỢ</strong><small>BRACKISH WATER</small></a>
-          <a class="portal portal-11" href="environments/bien-ven-bo/index.html"><span class="portal-number">11</span><span class="portal-icon">⌁</span><strong>BIỂN VEN BỜ</strong><small>COASTAL WATERS</small></a>
-          <a class="portal portal-12" href="environments/bien-xa-bo/index.html"><span class="portal-number">12</span><span class="portal-icon">◎</span><strong>BIỂN XA BỜ</strong><small>OPEN OCEAN</small></a>
-          <a class="portal portal-13" href="environments/sinh-canh-dac-thu/index.html"><span class="portal-number">13</span><span class="portal-icon">✧</span><strong>SINH CẢNH ĐẶC THÙ</strong><small>SPECIAL HABITATS</small></a>
-        </section>
       </div>
     </div>
-    <div class="joystick" id="joystick" aria-label="Joystick">
-      <div class="joystick-axis axis-x"></div>
-      <div class="joystick-axis axis-y"></div>
-      <div class="joystick-ring"></div>
-      <div class="joystick-knob" id="joystick-knob"><i></i></div>
-    </div>
-  </main>
+  </div>
+  <div class="brand"><span class="brand-symbol">W</span><span>WILD VIETNAM</span></div>
+  <button class="view-toggle" id="view-toggle" type="button" aria-label="Chuyển góc nhìn"><span class="view-icon">◉</span></button>
+  <div class="joystick" id="joystick" aria-label="Điều khiển">
+    <div class="joy-ring"></div><div class="joy-knob" id="joy-knob"></div>
+  </div>
+  <div class="near-door" id="near-door" aria-hidden="true"></div>
+</main>
 </body>
 </html>
