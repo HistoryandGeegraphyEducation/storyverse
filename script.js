@@ -53,7 +53,7 @@ function update(dt){
  state.z=clamp(state.z,-9.15,9.1);
  const moving=Math.abs(forward)>.05||Math.abs(turn)>.08;
  avatar.classList.toggle("walking",moving);
- avatar.style.transform=`translate3d(${state.x*100}px,0,${state.z*100}px) rotateY(${state.yaw}rad)`;
+ avatar.style.transform=`translate3d(${state.x}px,0,${state.z}px) rotateY(${state.yaw}rad)`;
  const cameraZ=state.view===3?state.z+4.3:state.z;
  const cameraY=state.view===3?-1.75:-1.56;
  const cameraX=state.x;
