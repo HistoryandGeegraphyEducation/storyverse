@@ -1,0 +1,1 @@
+(()=>{"use strict";const page=document.querySelector("[data-universe]");if(page)document.documentElement.dataset.universe=page.dataset.universe;})();
