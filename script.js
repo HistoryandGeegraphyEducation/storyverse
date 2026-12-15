@@ -55,7 +55,7 @@ function update(dt){
  avatar.classList.toggle("walking",moving);
  avatar.style.transform=`translate3d(${state.x}px,0,${state.z}px) rotateY(${state.yaw}rad)`;
  const cameraZ=state.view===3?state.z+4.3:state.z;
- const cameraY=state.view===3?-1.75:-1.56;
+ const cameraY=state.view===3?1.75:1.56;
  const cameraX=state.x;
  world.style.transform=`rotateY(${-state.yaw}rad) translate3d(${-cameraX*100}px,${cameraY*100}px,${-cameraZ*100}px) scale(100)`;
  if(forward!==0)state.walk+=dt*Math.abs(forward);
