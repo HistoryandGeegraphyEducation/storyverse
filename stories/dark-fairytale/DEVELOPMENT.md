@@ -273,3 +273,68 @@ Các hệ ma thuật được định hướng có thể mở rộng theo nhiề
 3. Không tự chuyển một ý tưởng đề xuất thành sự kiện hoặc quy tắc đã được xác lập.
 4. Khi bổ sung hoặc thay đổi thiết lập, cần cập nhật lại hồ sơ để tránh mâu thuẫn giữa cốt truyện, nhân vật, lịch sử và hệ thống ma thuật.
 5. Trọng tâm giai đoạn hiện tại là phát triển truyện và thế giới, chưa chuyển sang thiết kế trò chơi, âm thanh hay triển khai giao diện.
+
+
+---
+
+# 10. Quy chuẩn phát triển gia tộc và ma thuật — cập nhật
+
+Phần này ghi nhận các quy định mới nhất do người sáng tạo xác lập. Nếu nội dung ở các phần trước chưa thống nhất với phần này, ưu tiên quy định tại mục 10.
+
+## 10.1. Biểu tượng cổ xưa của gia tộc
+
+Biểu tượng của mỗi gia tộc được thiết kế thành một hình vẽ bằng **một đường nét duy nhất**. Đường nét phải kết hợp hai thành tố:
+
+- Hình tượng Zodiac hoặc linh tượng đại diện cho gia tộc.
+- Phẩm chất và tính biểu tượng của gia tộc.
+
+Một biểu tượng cần thể hiện đồng thời hình tượng và ý nghĩa đại diện, thay vì chỉ là hình vẽ linh vật hoặc ký hiệu phẩm chất tách rời.
+
+## 10.2. Cấu trúc ma thuật độc quyền
+
+Mỗi gia tộc có một hệ ma thuật độc quyền riêng. Những người con thuộc gia tộc đều có nền tảng của hệ ma thuật đó; ví dụ, người thuộc gia tộc sở hữu ma thuật Linh thể đều có Linh thể làm nền tảng.
+
+Từ nền tảng chung, ma thuật phát triển theo một trong ba dạng, tùy tương quan giữa Trí lực và Thể lực:
+
+| Tương quan | Dạng tiến hóa |
+|---|---|
+| Trí lực cao hơn Thể lực | Dạng Trí lực |
+| Thể lực cao hơn Trí lực | Dạng Thể lực |
+| Trí lực và Thể lực bằng nhau | Dạng Cân bằng |
+
+Mỗi dạng có những nhánh năng lực và kỹ thuật riêng. Ba dạng là ba hướng phát triển của cùng một hệ ma thuật gia tộc, không phải ba loại ma thuật độc quyền khác nhau.
+
+Ví dụ về Linh thể chỉ minh họa cấu trúc chung; không mặc định cả 13 gia tộc đều có cùng cách biểu hiện hoặc cùng loại nhánh năng lực.
+
+## 10.3. Sáu giai đoạn phát triển ma thuật
+
+| Giai đoạn | Độ tuổi | Quy định |
+|---|---:|---|
+| 1. Phát hiện thiên phú | 8 tuổi | Dần nhận biết xu hướng Trí lực, Thể lực hoặc Cân bằng |
+| 2. Thức tỉnh lần đầu | 15 tuổi | Sức mạnh thức tỉnh lần đầu nhưng chưa hoàn thiện |
+| 3. Thức tỉnh lần hai | 18 tuổi | Sức mạnh được định hình và có thể sử dụng thành thạo |
+| 4. Phát triển năng lực | 20–25 tuổi | Năng lực tiếp tục được phát triển |
+| 5. Hoàn thiện và biến đổi | Chưa quy định | Giai đoạn hoàn thiện và biến đổi ma thuật |
+| 6. Hoàn thiện toàn diện và thức tỉnh cấp cao | Chưa quy định | Giai đoạn hoàn thiện toàn diện, đạt thức tỉnh cấp cao |
+
+Độ tuổi và điều kiện cụ thể của giai đoạn 5 và 6 chưa được xác định. Không tự bổ sung mốc tuổi hoặc điều kiện vượt qua khi chưa có quyết định.
+
+## 10.4. Di sản gia tộc
+
+Kỷ vật của mỗi gia tộc mang biểu tượng Zodiac tương ứng. Đây là đặc điểm đã được xác lập cho hệ thống di sản gia tộc.
+
+Công dụng, nguồn gốc cụ thể, nghi thức kế thừa và việc kỷ vật có tác động trực tiếp đến ma thuật hay không vẫn chưa được quyết định.
+
+## 10.5. Ma thuật phổ thông
+
+Ma thuật phổ thông được định hướng theo nguyên tắc **đơn giản và tiêu hao ít ma năng**. Việc xây dựng hệ thống này cần tránh tạo ra quá nhiều tầng lớp, quy tắc hoặc cơ chế phức tạp không cần thiết.
+
+Các trường phái, cấp độ và phương pháp học tập sẽ được xác định ở bước phát triển riêng.
+
+## 10.6. Trình tự phát triển đã thống nhất
+
+1. Chốt biểu tượng cổ xưa: hình tượng, phẩm chất đại diện và ý nghĩa của từng gia tộc.
+2. Hoàn thiện ma thuật độc quyền: bản chất, phạm vi tác động, các nhánh năng lực và kỹ thuật đặc trưng.
+3. Xây dựng quá trình phát triển: các giai đoạn thức tỉnh, trưởng thành và tiến hóa ma thuật.
+4. Xác định di sản gia tộc: kỹ thuật bí truyền, nghi thức và năng lực đặc biệt được truyền qua các thế hệ; kỷ vật mang biểu tượng Zodiac.
+5. Xây dựng ma thuật phổ thông: trường phái, cấp độ và phương pháp học tập, theo định hướng đơn giản và ít tiêu hao ma năng.
